@@ -1,5 +1,10 @@
 # Notlar
 
+## Çalışma kuralları
+- **Yapılacaklar listesi:** kullanıcının istekleri ("bunları listeye yaz") "yap" / "push et" diyene kadar yalnız listeye yazılır. Madde eklenince cevap olarak sadece o madde numarasıyla yazılır (ör. "3. …"), "yapayım mı?" diye sorulmaz. "Yap" deyince, ses/görsel gelince ya da herhangi bir push olunca liste topluca yapılır ve boşaltılır.
+- Bu liste Popeye Fighter listesinden ayrıdır; kullanıcı her listeyi ayrı sorar.
+- Oyunun değerleri ve kuralları `OYUN.md`'dedir.
+
 ## Sürüm geçmişi kuralı (her zaman son 2 sürüm)
 GitHub'da bu repoda her zaman sadece son 2 sürüm (commit) tutulur. Yeni sürüm push edilirken en eski (3.) sürüm silinir:
 1. Yeni değişikliği commit et.
